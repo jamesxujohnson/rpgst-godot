@@ -1,5 +1,7 @@
 # RPG Story Toolkit for Godot
 
+![RPG Story Toolkit: Story dock + Rpgst autoload](screenshots/cover.png)
+
 A free Godot 4 plugin for [RPG Story Toolkit](https://rpgstorytoolkit.com/godot), the app where you write your game's lore, stats and dialogue. The app saves your tables and dialogue into your project as `.tres` resources on every save. This plugin makes them easy to use:
 
 - **Story dock**: every table and condition in your project, with its records. Double-click one to open it in the Inspector. It refreshes when the app saves.
@@ -33,3 +35,13 @@ RPG Story Toolkit is free on Mac and Windows: [rpgstorytoolkit.com/godot](https:
 ## Licence
 
 This plugin is MIT licensed (see LICENSE). The RPG Story Toolkit app has its own licence.
+
+## Screenshots
+
+Turn on Godot in the app's Engine files window. It finds your Godot project and writes `.tres` files the plugin reads:
+
+![The Engine files window with Godot picked](screenshots/engine-files.png)
+
+Your tables in the app, the same records the `Rpgst` autoload returns:
+
+![A Characters table with HP, Level and Boss columns](screenshots/tables.png)
